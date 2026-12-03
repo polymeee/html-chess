@@ -1,2 +1,2 @@
 # html-chess
-Small html for you to play chess on it.
+Small html file for you to play chess on it.
